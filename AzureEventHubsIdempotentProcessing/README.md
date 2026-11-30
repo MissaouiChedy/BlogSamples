@@ -10,12 +10,14 @@ Each console app of the sample demonstrates one technique for making the process
 
 | # | Technique | Project |
 |---|-----------|---------|
-| 1 | Remember What You Processed | `IdempotencyTechnique1` |
+| 1 | [Remember What You Processed](https://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs-part-2-remember-what-you-processed.html) | `IdempotencyTechnique1` |
 | 2 | Rely on Natural State | `IdempotencyTechnique2` |
 | 3 | Remember Where You Left Off | `IdempotencyTechnique3` |
 | 4 | Use Declarative Events | `IdempotencyTechnique4` |
 
-This example is discussed in the [Idempotent Event Processing With Azure Event Hubs](http://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs.html) blog post.
+This example is discussed in the [Idempotent Event Processing With Azure Event Hubs](https://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs-part-1.html) blog post series:
+- [Part 1](https://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs-part-1.html): introduces the problem and the techniques
+- [Part 2: Remember What You Processed](https://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs-part-2-remember-what-you-processed.html): discusses Technique 1
 
 ## Pre-Requisites
 - [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or Alternatively [VS Code](https://code.visualstudio.com/) with the [C# Dev Kit Extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
@@ -36,7 +38,7 @@ All the Azure resources of the sample are created in the `rg-test-azure-event-hu
 
 ### Technique 1: Remember What You Processed
 
-The following diagram shows the setup of the first technique:
+The following diagram shows the setup of the first technique, discussed in [Part 2](https://blog.techdominator.com/article/idempotent-event-processing-with-azure-event-hubs-part-2-remember-what-you-processed.html) of the blog post series:
 
 ![Sample Overview Idempotency Technique 1](doc-images/BlogSamples-IdempotencyTechnique1Overview.drawio.png)
 
